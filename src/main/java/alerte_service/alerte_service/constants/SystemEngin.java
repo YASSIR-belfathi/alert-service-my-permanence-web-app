@@ -1,0 +1,40 @@
+package alerte_service.alerte_service.constants;
+
+import java.util.List;
+
+public class SystemEngin {
+    public static final List<String> listSystem = List.of(
+            "Appoints",
+            "Cabine/Accessoires",
+            "Chenille",
+            "circuit d'air",
+            "circuit d'huile compresseur",
+            "circuit de chauffage",
+            "circuit de démarrage",
+            "circuit de gasoil",
+            "circuit Electrique",
+            "Circuit Froid/climat",
+            "Circuit Refroidissement",
+            "Derrik et Accessoires",
+            "Direction",
+            "Déplacement machine",
+            "Entretien",
+            "F/Climat",
+            "Gobet/accessoires",
+            "Graissage",
+            "Graissage automatique",
+            "Levage et fonçage",
+            "Ligne outils",
+            "Moteur de roues",
+            "Moteur thermique",
+            "mouvements",
+            "OPM",
+            "Orientation",
+            "Pelle",
+            "Pneumatiques",
+            "Structure",
+            "Suspension",
+            "Translation",
+            "Translation et track",
+            "transmission");
+}
